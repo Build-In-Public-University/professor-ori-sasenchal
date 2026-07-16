@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "sasenchal",
+  "slug": "sasenchal",
+  "repo": "professor-ori-sasenchal",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 1636,
+  "active_days": 254,
+  "first_seen": "2025-07-27T15:13:45.377000+00:00",
+  "last_seen": "2026-07-05T15:38:13.924000+00:00",
+  "top_channels": [
+    {
+      "channel": "✡️⛩️samsenchal-log",
+      "messages": 623
+    },
+    {
+      "channel": "general",
+      "messages": 160
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 145
+    },
+    {
+      "channel": "✍️walter-log",
+      "messages": 121
+    },
+    {
+      "channel": "✍️eval-log",
+      "messages": 90
+    },
+    {
+      "channel": "✝️🌅tiantmin-log",
+      "messages": 49
+    },
+    {
+      "channel": "taijitu-log",
+      "messages": 45
+    },
+    {
+      "channel": "⛩️mettalignment",
+      "messages": 41
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 199
+    },
+    {
+      "handle": "eval laden",
+      "count": 76
+    },
+    {
+      "handle": "Walter",
+      "count": 53
+    },
+    {
+      "handle": "patcon",
+      "count": 49
+    },
+    {
+      "handle": "Tim",
+      "count": 45
+    },
+    {
+      "handle": "Pixiedust",
+      "count": 43
+    },
+    {
+      "handle": "Hephaistos Fnord",
+      "count": 42
+    },
+    {
+      "handle": "Taijitu",
+      "count": 40
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/sasenchal?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.512010+00:00"
+}
